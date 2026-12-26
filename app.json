@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "STEADY",
+    "slug": "steady",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single",
+      "name": "STEADY",
+      "shortName": "STEADY",
+      "themeColor": "#5b34c7",
+      "backgroundColor": "#f3f3f0",
+      "lang": "en"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "description": "Log routines, tasks and exercises, and watch your progress.",
+    "experiments": {
+      "baseUrl": "/Steady.app"
+    }
+  }
+}
